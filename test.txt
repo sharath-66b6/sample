@@ -1,0 +1,5 @@
+make funct, calculation part up and down to look like a hurry , busy low level coding knowledge man rewrite this code.
+
+use small variable and function name, change structure of code.
+
+remove comments and modify this code that anyone can't find that i have copied
